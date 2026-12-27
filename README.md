@@ -35,7 +35,7 @@ Built as a lightweight, fast, and portable utility for networking practice, subn
 Download the raw script directly into `/usr/local/bin` so it is available system-wide (without modifying `~/.zshrc` or `~/.bashrc`), and make it executable:
 
 ```bash
-sudo curl -fsSL https://raw.githubusercontent.com/<TU_USUARIO>/subnet/main/subnet -o /usr/local/bin/subnet
+sudo curl -fsSL https://raw.githubusercontent.com/ramarak/subnet/main/subnet -o /usr/local/bin/subnet
 sudo chmod +x /usr/local/bin/subnet
 ```
 
@@ -107,7 +107,7 @@ Fue creada como una utilidad ligera, rápida y portable para practicar redes, re
 Descarga el archivo *raw* directamente en `/usr/local/bin` para usarlo como comando global del sistema (sin necesidad de agregar funciones a `~/.zshrc` ni `~/.bashrc`) y dale permisos de ejecución:
 
 ```bash
-sudo curl -fsSL https://raw.githubusercontent.com/<TU_USUARIO>/subnet/main/subnet -o /usr/local/bin/subnet
+sudo curl -fsSL https://raw.githubusercontent.com/ramarak/subnet/main/subnet -o /usr/local/bin/subnet
 sudo chmod +x /usr/local/bin/subnet
 ```
 
